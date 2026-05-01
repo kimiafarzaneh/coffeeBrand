@@ -1,0 +1,77 @@
+# ========================
+# Directus Specific
+# ========================
+directus/data/
+directus/uploads/
+directus/extensions/.registry
+
+# ========================
+# Dependencies
+# ========================
+node_modules/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example
+!.env.test
+
+# ========================
+# Next.js
+# ========================
+.next/
+out/
+
+# ========================
+# Build Output
+# ========================
+dist/
+build/
+
+# ========================
+# Deployment Platforms
+# ========================
+.netlify/
+.vercel/
+.wrangler/
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Testing
+# ========================
+coverage/
+
+# ========================
+# Cache / Temp
+# ========================
+.eslintcache
+.stylelintcache
+.cache/
+
+# ========================
+# Certificates
+# ========================
+certificates/
+
+# ========================
+# IDE / Editors
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
